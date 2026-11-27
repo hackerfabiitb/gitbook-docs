@@ -7,7 +7,7 @@
 * [litho-v1](tools/litho-v1/README.md)
   * [SOP](tools/litho-v1/sop.md)
   * [XYZ Stage](tools/litho-v1/xyz-stage.md)
-* [sputter-v2](tools/sputter-v2.md)
+* [sputter-v1](tools/sputter-v1.md)
 * [tube-furnace](tube-furnace.md)
 * [dopant (diy)](tools/dopant-diy.md)
 * [thermal-evaporator-v1](tools/thermal-evaporator-v1.md)
