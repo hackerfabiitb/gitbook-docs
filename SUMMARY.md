@@ -13,6 +13,10 @@
 * [thermal-evaporator-v1](tools/thermal-evaporator-v1.md)
 * [TCB](tools/tcb.md)
 
+***
+
+* [Vendors](vendors.md)
+
 ## FAB BASICS
 
 * [Wafer Info](fab-basics/wafer-info.md)
