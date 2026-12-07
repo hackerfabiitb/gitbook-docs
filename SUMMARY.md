@@ -2,6 +2,10 @@
 
 * [HackerFab IITB Docs](README.md)
 
+## Simulation
+
+* [OpenTCAD](https://hackerfabiitb.gitbook.io/opentcad/)
+
 ## Tools
 
 * [litho-v1](tools/litho-v1/README.md)
@@ -31,7 +35,6 @@
 * [Liftoff](processes/liftoff.md)
 * [NMOS](processes/nmos.md)
 * [Doping](processes/doping.md)
-* [OpenTCAD (simulation)](https://hackerfabiitb.gitbook.io/opentcad/)
 
 ***
 
