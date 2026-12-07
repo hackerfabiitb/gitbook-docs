@@ -31,6 +31,7 @@
 * [Liftoff](processes/liftoff.md)
 * [NMOS](processes/nmos.md)
 * [Doping](processes/doping.md)
+* [OpenTCAD (simulation)](https://hackerfabiitb.gitbook.io/opentcad/)
 
 ***
 
