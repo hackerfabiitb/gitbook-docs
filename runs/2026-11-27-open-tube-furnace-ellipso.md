@@ -19,6 +19,6 @@ description: Characterizing oxide growth over time
 
 
 
-Data&#x20;
+## Data:
 
 {% file src="../.gitbook/assets/SiO2_thickness_vs_time.pdf" %}
