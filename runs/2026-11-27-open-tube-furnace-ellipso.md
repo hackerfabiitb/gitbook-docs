@@ -1,5 +1,5 @@
 ---
-description: Characterizing oxide growth over time at
+description: Characterizing oxide growth over time
 ---
 
 # 2026-11-27 open tube furnace ellipso
