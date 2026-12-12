@@ -43,3 +43,4 @@
   * [2026-07-07 furnace ellipso](runs/2026-07-07-furnace-ellipso.md)
   * [2026-07-07 sputter profilo](runs/2026-07-07-sputter-profilo.md)
   * [USAF resolution test](runs/usaf-resolution-test.md)
+  * [2026-11-27 open tube furnace ellipso](runs/2026-11-27-open-tube-furnace-ellipso.md)
