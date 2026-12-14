@@ -15,7 +15,9 @@
 * [tube-furnace](tube-furnace.md)
 * [dopant (diy)](tools/dopant-diy.md)
 * [thermal-evaporator-v1](tools/thermal-evaporator-v1.md)
-* [TCB](tools/tcb.md)
+* [TCB](tools/tcb/README.md)
+  * [Build](tools/tcb/build.md)
+  * [Procurement](tools/tcb/procurement.md)
 
 ***
 
