@@ -41,7 +41,8 @@
 ***
 
 * [HackerFab Universe](hackerfab-universe/README.md)
-  * [ALD-M2M 2026 Conference Notes](hackerfab-universe/ald-m2m-2026-conference-notes.md)
+  * [ALD-M2M 2026 Conference Notes](hackerfab-universe/ald-m2m-2026-conference-notes/README.md)
+    * [ALD M2M 2026   Detailed Notes](hackerfab-universe/ald-m2m-2026-conference-notes/ald-m2m-2026-detailed-notes.md)
 * [Runs](runs/README.md)
   * [2026-07-07 furnace ellipso](runs/2026-07-07-furnace-ellipso.md)
   * [2026-07-07 sputter profilo](runs/2026-07-07-sputter-profilo.md)
