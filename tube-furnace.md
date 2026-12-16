@@ -34,7 +34,7 @@ This documentation is provided for educational and informational purposes only. 
 
 ## Bill of Materials
 
-Links to all the materials will be provided in another table separately.&#x20;
+Links to all the materials will be provided in another table separately.
 
 <table><thead><tr><th width="153.6640625">Material</th><th>Purpose</th><th>Quantity</th><th>Cost</th><th width="149">Net Cost (INR)</th></tr></thead><tbody><tr><td>Quartz Tube (67mm dia, 800mm)</td><td>Tube</td><td>1</td><td>Vendor will give a Quotation</td><td>2500</td></tr><tr><td>Kanthal A1 14 SWG</td><td>Heating Element</td><td>1 kg</td><td>Depends on vendor (INR 3-5k)</td><td>4703.39</td></tr><tr><td>Kanthal A1 20 SWG</td><td>A "brace" for the heating element</td><td>100 g</td><td>Depends on the vendor</td><td>300</td></tr><tr><td>Whytheat A</td><td>Refractory Cement</td><td>25 kg</td><td>INR 168/kg. The rate for Whytheat is pretty standard</td><td>4200</td></tr><tr><td>Inner PVC Pipe (75mm dia, 1m length) with the cap</td><td>To create the cement mold</td><td>1</td><td>Depends on vendor, but PVC pipes are in every hardware store and they are pretty cheap.</td><td>300</td></tr><tr><td>Outer PVC Pipe (160 mm dia, 1m length) with the cap</td><td>To create cement mold</td><td>1</td><td>Depends on vendor</td><td>500</td></tr><tr><td>Steel Rod of diameter 7mm and length 60 cm</td><td>Used to coil the kanthal</td><td>1</td><td>Depends on the steel shop. They will probably just cut a bigger rod</td><td>100</td></tr><tr><td>Ceramic Wool of density 96g/cc</td><td>Used as insulation around the refractory cement cast</td><td>10 kgs</td><td>110/kg, again the rate for ceramic wool is pretty standard.</td><td>1100</td></tr><tr><td>MS Sheets (3 by 4 feet)</td><td>Will be made into the enclosure</td><td>4 sheets (~30 kgs)</td><td>Go into the steel market and buy it yourself. The cheapest rate I found it at in Mumbai was 90/kg. There were some vendors trying to sell it to me at 200/kg as well.</td><td>2700</td></tr><tr><td>Steel angles (100cm)</td><td>To provide mechanical support and strengthen the steel enclosure</td><td>2</td><td>Again, depends on the vendor. They are pretty cheap and you should be able to get them under 200 rupees.</td><td>400</td></tr><tr><td>Screws</td><td>To make one face of the steel enclosure removable</td><td>20</td><td>1 rupee per screw</td><td>20</td></tr><tr><td>Temperature Controller (Multispan UTC-4202G+)</td><td>For PID Temperature control</td><td>1</td><td>Buy the temperature controller as per budget. Read the section on the temperature controller to get to know more</td><td>3300</td></tr><tr><td>Solid State Relay (SSR) 40 Amps</td><td>For electrical isolation, and helps the temperature controller do its job using PWM</td><td>1</td><td>As per MRP. This will be available in any electronics store</td><td>250</td></tr><tr><td>Aluminium Heat Sink</td><td>To help regulate the temperature of the SSR</td><td>1</td><td>As per MRP. This may take some time to find.</td><td>200</td></tr><tr><td>Thermal Paste</td><td>Goes between the heat sink and the SSR</td><td>1</td><td>As per MRP. You'll find this in any laptop repair shop</td><td>100</td></tr><tr><td>Bakelite Connector 30 Amps (6-Way open connection)</td><td>Connects Mains voltage, SSR and heating element. This is where all the electronic components meet.</td><td>1</td><td>As per MRP. This may take some time to find.</td><td>30</td></tr><tr><td>Mains Switch (Single Pole MCB, 25 Amps)</td><td>Turn this on to let power from your outlet into your circuit</td><td>1</td><td>As per MRP. You'll find this in your normal electronics store</td><td>300</td></tr><tr><td>Heating Switch (Single Pole MCB, 2 Amps Rocker type)</td><td>Turn this on to let power from your circuit into your heating element</td><td>1</td><td>As per MRP.</td><td>300</td></tr><tr><td>LED Light (Big one)</td><td>Indicates whether the tube furnace is on or off</td><td>2</td><td>As per MRP.</td><td>40</td></tr><tr><td>K type MI thermocouple (Mineral insulated)</td><td>To measure the temperature. The thermocouple should be of appropriate dimensions and should be mineral insulated</td><td>1</td><td>Vendor will give you a quotation</td><td>1950</td></tr><tr><td>Internal wiring (2.5 sqmm)</td><td>To connect the high current parts of the circuit</td><td>1m</td><td>35-50/meter</td><td>50</td></tr><tr><td>Internal wiring (1 sqmm)</td><td>Normal electrical wires to connect everything</td><td>2m</td><td>20-30/meter</td><td>60</td></tr><tr><td>Metal Box</td><td>To keep all the electrical components</td><td>1</td><td>You can find some scrap box or make this yourself</td><td>0</td></tr><tr><td>Quartz Boat with hook</td><td>To keep the silicon wafer</td><td>1</td><td>Vendor will give a quotation</td><td>100</td></tr><tr><td>Push-Pull Quartz rod (Length 1m)</td><td>To push and pull the quartz boat in and out of the tube furnace</td><td>1</td><td>Vendor will give a quotation</td><td>600</td></tr><tr><td>Standard Ammeter</td><td>To measure the current going in the coil</td><td>1</td><td>Buy the standard one you see in labs</td><td>500</td></tr><tr><td>Standard Voltmeter</td><td>To measure voltage across mains</td><td>1</td><td>Buy the standard on you see in labs</td><td>500</td></tr><tr><td>Porcelain connector (15 Amps)</td><td>For connecting the coil to standard wiring</td><td>2</td><td>20/piece</td><td>40</td></tr><tr><td>Ceramic beads</td><td>To safely insulate the exposed coil</td><td>1 kg</td><td>You will need much less than 1kg. We found some in our lab, so we didn't have to buy any.</td><td>150</td></tr><tr><td>Build Cost</td><td>Net build cost, if you don't mess anything up</td><td>-</td><td>-</td><td><strong>31,543.39</strong></td></tr><tr><td>Angle Grinder</td><td>To cut steel, kanthal, a very useful tool to have in general</td><td>1</td><td>You might get this below 2500</td><td>2500</td></tr><tr><td>Cutting Wheel</td><td>The angle grinder will be fitted with this, buy an extra incase the first one wears off</td><td>2</td><td>50/piece</td><td>100</td></tr><tr><td>Drill</td><td>Will be used for tapping the steel plate</td><td>1</td><td>Again, you might get this cheaper</td><td>3000</td></tr><tr><td>Thread Bit</td><td>For the drill</td><td>1</td><td>Again, you might get this cheaper</td><td>150</td></tr><tr><td>Aluminium Paint</td><td>So that the steel enclosure does not rust</td><td>1</td><td>350</td><td>350</td></tr><tr><td>Turpentine Oil</td><td>You will most likely need it to remove any paint off of your skin</td><td>1L</td><td>150</td><td>150</td></tr><tr><td>Multimeter</td><td>You should have this by now</td><td>1</td><td>200</td><td>200</td></tr><tr><td>Clampmeter</td><td>Not necessary, but useful</td><td>1</td><td>300</td><td>300</td></tr><tr><td>Fabrication Cost</td><td>To fabricate the coil and the steel enclosure you will need access to a lathe and a welding machine.</td><td>-</td><td>This cost is variable, and depends on how much your vendor charges you.</td><td>3447</td></tr><tr><td>Net Budget</td><td>-</td><td>-</td><td>-</td><td><strong>35,500</strong></td></tr></tbody></table>
 
@@ -44,7 +44,7 @@ Links to all the materials will be provided in another table separately.&#x20;
 
 This build covers the conversion of the Kanthal wire into a coil, creating the refractory cement cast, covering it with ceramic wool and fabricating the steel enclosure. Quite a bit of this is laborious work, so you might need a few keen helpers here and there, be ready to ask for help! After all of this, the furnace should look like this :
 
-<figure><img src=".gitbook/assets/E16B28F8-F306-4B6A-ABBD-8C4B7FE10522_1_105_c (2).jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/E16B28F8-F306-4B6A-ABBD-8C4B7FE10522_1_105_c.jpeg" alt=""><figcaption></figcaption></figure>
 
 #### The Heating Element
 
@@ -72,7 +72,7 @@ To fabricate the coil:
 * Measure the finished coil's resistance with a multimeter.
 * Confirm that the coil is longer than 5 m.
 
-After the coil has been machined, it should look like this (notice the loose wire at the ends) :&#x20;
+After the coil has been machined, it should look like this (notice the loose wire at the ends) :
 
 <figure><img src=".gitbook/assets/EC823C91-2E64-4783-84AE-D3A197F41508_1_105_c.jpeg" alt=""><figcaption></figcaption></figure>
 
@@ -100,7 +100,7 @@ The precise shape of our heating element would be a coiled coil as shown below:
 
 <figure><img src=".gitbook/assets/Screenshot 2026-07-28 at 8.36.15 PM.png" alt=""><figcaption></figcaption></figure>
 
-The image is a bit poor, but this is a model of the actual heating element inside the furnace.&#x20;
+The image is a bit poor, but this is a model of the actual heating element inside the furnace.
 
 Here is a general workflow of what we will be doing next :
 
@@ -129,7 +129,7 @@ Thats it! The coiled coil is done!
 
 #### 2.2 The PVC Mould
 
-The PVC mould, at the end of the day, is a mould. The only purpose it serves is to shape the cement cast. However, there are some things you must take into consideration before pouring in the cement :&#x20;
+The PVC mould, at the end of the day, is a mould. The only purpose it serves is to shape the cement cast. However, there are some things you must take into consideration before pouring in the cement :
 
 1. Make holes to let the loose Kanthal ends out
 2. Install the PVC pipe caps in such a way so that water can be drained from the cement
@@ -148,13 +148,13 @@ Once that is done, just put the cap onto the outer PVC and cover the inner parts
 
 This leaves an essential gap between the PVC cap and the cement, so that they don't stick and the water can drain through it. Now, carefully lower the coiled coil on the inner PVC and fit it into the hole on the outer PVC cap. Make sure the coil maintains a uniform pitch throughout this procedure.
 
-![](.gitbook/assets/56A03145-37BB-49F9-92B6-9999C89FF784_1_105_c.jpeg)&#x20;
+![](.gitbook/assets/56A03145-37BB-49F9-92B6-9999C89FF784_1_105_c.jpeg)
 
-Now that this is done, only install the inner PVC cap on one side, which is the side from which we will pour the cement. It should not be installed on the other side so that water can drain out.&#x20;
+Now that this is done, only install the inner PVC cap on one side, which is the side from which we will pour the cement. It should not be installed on the other side so that water can drain out.
 
 #### 2.3 The Cement Pour
 
-This is the last and final step after which you will have a ready to use heating element.&#x20;
+This is the last and final step after which you will have a ready to use heating element.
 
 * Mix the cement with water in a 4:1 ratio (4 parts water 1 part cement)
 * Pour it inside the mould
@@ -169,24 +169,24 @@ After pouring, it should be kept upright and secured:
 
 <figure><img src=".gitbook/assets/2AFDBF07-8FA3-4591-B392-2ED3FF64D3DC_1_105_c.jpeg" alt=""><figcaption></figcaption></figure>
 
-Some itty bitty things you need to worry about :&#x20;
+Some itty bitty things you need to worry about :
 
-* There should be no bubbles in the cement&#x20;
+* There should be no bubbles in the cement
   * To remove all the bubbles, take a steel rod and "churn" the cement
   * MAKE SURE to not disturb or touch the coil while doing this
 * The coil should not move because of the cement, to ensure this you need to coil the coil around the inner PVC as tightly as possible.
 
 #### 2.4 Curing the Cement
 
-Removing the PVC pipes utilizes quite a bit of firepower. Firstly, cut of the outer PVC using an angle grinder :&#x20;
+Removing the PVC pipes utilizes quite a bit of firepower. Firstly, cut of the outer PVC using an angle grinder :
 
 <figure><img src=".gitbook/assets/51D6C351-45E1-4C61-BF92-688577C5871D_1_105_c.jpeg" alt=""><figcaption></figcaption></figure>
 
-The uncured cement should look something like this, even after trying our hardest to remove all the bubbles, some were still there :&#x20;
+The uncured cement should look something like this, even after trying our hardest to remove all the bubbles, some were still there :
 
 <figure><img src=".gitbook/assets/9756E15E-6BC1-4BBF-B984-BD95D91117A1_1_105_c.jpeg" alt=""><figcaption></figcaption></figure>
 
-There is no peaceful way to remove the inner PVC. Use a oxygen blowtorch to melt the inner PVC off the cement :&#x20;
+There is no peaceful way to remove the inner PVC. Use a oxygen blowtorch to melt the inner PVC off the cement :
 
 <figure><img src=".gitbook/assets/94E06CCD-A69D-4686-A7DA-D65C7963D83A_1_105_c.jpeg" alt=""><figcaption></figcaption></figure>
 
@@ -222,7 +222,7 @@ We needed help with welding, since we are not trained to weld. In this image you
 
 <figure><img src=".gitbook/assets/CB2D16C0-3AA8-4E3E-A42D-87503CA54361_1_102_o.jpeg" alt=""><figcaption></figcaption></figure>
 
-Make a square hole in the bottom plate and weld it in, make sure to leave the top plate uninstalled:&#x20;
+Make a square hole in the bottom plate and weld it in, make sure to leave the top plate uninstalled:
 
 <figure><img src=".gitbook/assets/3368D49D-40FC-47FD-B626-0BE0391579F5_1_102_a.jpeg" alt=""><figcaption></figcaption></figure>
 
@@ -232,31 +232,31 @@ This is certainly the most itchy part of the entire thing. Ceramic wool is dange
 
 <figure><img src=".gitbook/assets/2ED1152C-B197-43F9-AA8A-2B7E39D5B82D_1_105_c.jpeg" alt=""><figcaption></figcaption></figure>
 
-Do some jugaad to find out the perfect cutout for the top plate :&#x20;
+Do some jugaad to find out the perfect cutout for the top plate :
 
 <figure><img src=".gitbook/assets/56B2B3AB-8A3A-4413-B2F1-EA490956CDB2_1_106_c.jpeg" alt=""><figcaption></figcaption></figure>
 
-And then after cutting it with a knife, fit it on the bottom plate :&#x20;
+And then after cutting it with a knife, fit it on the bottom plate :
 
 <figure><img src=".gitbook/assets/CF0CCEA6-CDB5-4CB6-8233-884D0443C3CC_1_105_c.jpeg" alt=""><figcaption></figcaption></figure>
 
-The next step is quite a bit of manual labor, and it involves wrapping the cement cast in as much insulation as you have available. Get one person to do the rolling, one person to slide the wool beneath the role, and one person to cut off the excess roll, after all this you'll get a very well packed roll of insulation :&#x20;
+The next step is quite a bit of manual labor, and it involves wrapping the cement cast in as much insulation as you have available. Get one person to do the rolling, one person to slide the wool beneath the role, and one person to cut off the excess roll, after all this you'll get a very well packed roll of insulation :
 
 <figure><img src=".gitbook/assets/A69507C0-CE1E-40AA-8423-70F8E8FEB9E9_1_105_c.jpeg" alt=""><figcaption></figcaption></figure>
 
-Now, just pack the gaps with whatever ceramic wool you have left, screw in the top plate and you're good to go!&#x20;
+Now, just pack the gaps with whatever ceramic wool you have left, screw in the top plate and you're good to go!
 
-Cover the loose ends of the Kanthal with ceramic beads, and using a porcelain connector connect it to live and neutral. Stuff some ceramic wool around the inner cement and insert the quartz tube into it so that it does not touch the cement and is centered. Paint the steel enclosure with aluminum paint and connect it to ground. Voila! The tube furnace is ready! This was our tube furnace just after it was built :&#x20;
+Cover the loose ends of the Kanthal with ceramic beads, and using a porcelain connector connect it to live and neutral. Stuff some ceramic wool around the inner cement and insert the quartz tube into it so that it does not touch the cement and is centered. Paint the steel enclosure with aluminum paint and connect it to ground. Voila! The tube furnace is ready! This was our tube furnace just after it was built :
 
 <figure><img src=".gitbook/assets/60875E49-C4B3-431C-A5C4-9B5A587117D8_1_105_c.jpeg" alt=""><figcaption></figcaption></figure>
 
-After moving it to our lab, and spray painting the circuit box with black spray paint from Mr. DIY :&#x20;
+After moving it to our lab, and spray painting the circuit box with black spray paint from Mr. DIY :
 
 <figure><img src=".gitbook/assets/9D57DB4E-E240-4D69-8EA1-18B3E310B406_1_102_a.jpeg" alt=""><figcaption></figcaption></figure>
 
 For any questions regarding the build, please email me at rushat.dixit@gmail.com, or join our discord server : [https://discord.gg/EcQqY8Dmv3](https://discord.gg/EcQqY8Dmv3)
 
-The SOP has been included separately. &#x20;
+The SOP has been included separately.
 
 ### The Circuit
 
@@ -311,8 +311,6 @@ Bakelite Connector: We've used it to interface all the connections we need safel
 This is what the overall circuit looks like:
 
 <figure><img src=".gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
-
-
 
 ## Safety
 
