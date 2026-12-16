@@ -1,10 +1,8 @@
 # ALD-M2M 2026 Conference Notes
 
-{% file src="../.gitbook/assets/ALD-M2M 2026 - Detailed Notes (2).pdf" %}
+{% file src="../.gitbook/assets/ALD-M2M 2026 - Detailed Notes (3).pdf" %}
 
-ALD-M2M 2026 (International Workshop on Atomic Layer Deposition: Materials-to-Manufacturing), IIT Bombay, 13–15 Dec 2026.
-
-
+ALD-M2M 2026 (International Workshop on Atomic Layer Deposition: Materials-to-Manufacturing), IIT Bombay, 13–15 Dec 2026. Names and positions are copied from the lineup banner.
 
 ### Speakers
 
@@ -57,7 +55,7 @@ Veeco Fiji G2 at UM. Remote ICP plasma, 8-inch wafer compatible, in-situ spectro
 * Precursor: Mo(NtBu)2(NMe2)2 (a bis-imido bis-amido Mo compound), with H2S + H2 + Ar plasma as co-reactant.
 * Window: 100–450 °C at 100 W plasma.
 * Pulse diagram shows a 6 s Mo dose and 20 s H2S plasma, with Ar purges between.
-* Characterisation: TEM shows a layered film, grain size about 10–50 nm. 12 cycles gives a monolayer signature (Raman + PL). The Raman peak separation (Δ) grows with the number of layers. XPS shows stoichiometric film.
+* Characterisation: TEM shows a layered film, grain size about 10–50 nm. Twelve cycles give a monolayer signature (Raman + PL). The Raman peak separation (Δ) grows with the number of layers. XPS shows stoichiometric film.
 * Reference: Sharma, Bol et al., _Nanoscale_ (2018). Volume and page are unreadable.
 
 #### Replacing H2S with TBDS
@@ -147,7 +145,7 @@ Reactivity rises left to right:
 
 ### Parag Banerjee (Professor, University of Central Florida) - in-situ techniques + AI/ML
 
-* **Opening.** TEM of Micron DRAM capacitors (TiN on hemispherical-grain poly-Si with 4.2 nm Al2O3), from his IEEE Electron Device Letters paper. Outline: in-situ techniques in ALD/ALE (spectroscopic ellipsometry and quadrupole mass spectrometry), in-situ + ML, AI-driven analysis, linking ab initio to in situ.
+* **Opening.** TEM of Micron DRAM capacitors (TiN on hemispherical-grain poly-Si with 4.2 nm Al2O3), from his _IEEE Electron Device Letters_ paper. Outline: in-situ techniques in ALD/ALE (spectroscopic ellipsometry and quadrupole mass spectrometry), in-situ + ML, AI-driven analysis, linking ab initio to in situ.
 * **ALD and ALE basics.** ALD of Al2O3: 2 Al(CH3)3 + 3 H2O → Al2O3 + 6 CH4. Thermal ALE of ZnO with acetylacetone: 2 H(acac) + ZnO → Zn(acac)2↑ + H2O↑.
 
 #### In-situ methods
@@ -185,12 +183,21 @@ Reactivity rises left to right:
 
 ### Ritwik Bhatia (Staff Scientist, Veeco Instruments) - ALD process development
 
-* **ALD window.** Every process has a temperature range where growth saturates at one layer. Below it you get condensation or too little activation energy. Above it you get decomposition or desorption.
-  * Al2O3: wide window 150–250 °C, desorption above 300 °C, incomplete reaction below 80 °C.
-  * ZnO: window with GPC falling as temperature rises, incomplete reaction below 80 °C.
-  * TiO2 (TDMAT + H2O): window with falling GPC at 120–250 °C, decomposition above 250 °C (Abendroth et al., _Thin Solid Films_ 2013).
-* **Modelling non-idealities.** A model with five pathways: ideal ALD, decomposition, reaction with physisorbed precursor (two cases), and reaction with decomposed precursor. It is the only model that covers decomposition and physisorption. Reference: Muneshwar and Cadien, _J. Appl. Phys._ 2018. Triratna Muneshwar is on this conference's organising committee at IIT Bombay.
-* **Batch HfO2.** Flow bypasses the wafer stack (about 1 m/s outside versus 2–5 cm/s between wafers), so uniformity suffers. HfO2 1σ about 4.6% (approx.); Al2O3 about 1.9%, 4–5x better. Non-ALD growth has to be accounted for.
+#### ALD window
+
+Every process has a temperature range where growth saturates at one layer. Below it you get condensation or too little activation energy. Above it you get decomposition or desorption.
+
+* Al2O3: wide window 150–250 °C, desorption above 300 °C, incomplete reaction below 80 °C.
+* ZnO: window with GPC falling as temperature rises, incomplete reaction below 80 °C.
+* TiO2 (TDMAT + H2O): window with falling GPC at 120–250 °C, decomposition above 250 °C (Abendroth et al., _Thin Solid Films_ 2013).
+
+#### Modelling non-idealities
+
+A model with five pathways: ideal ALD, decomposition, reaction with physisorbed precursor (two cases), and reaction with decomposed precursor. It is the only model that covers decomposition and physisorption. Reference: Muneshwar and Cadien, _J. Appl. Phys._ 2018. Triratna Muneshwar is on this conference's organising committee at IIT Bombay.
+
+#### Batch HfO2
+
+Flow bypasses the wafer stack (about 1 m/s outside versus 2–5 cm/s between wafers), so uniformity suffers. HfO2 1σ about 4.6% (approx.); Al2O3 about 1.9%, 4–5x better. Non-ALD growth has to be accounted for.
 
 #### Process development steps
 
@@ -227,8 +234,14 @@ Reactivity rises left to right:
 * Check vapour pressure.
 * Pick the co-reactant: oxides use H2O, O3 or O2 plasma; nitrides use NH3, N2H4 or N2 plasma; metals use H2 plasma or others.
 * Sources: literature, suppliers, related precursors, “your friendly neighbourhood chemistry professor”, experiments.
-* **IGZO in high aspect ratio structures.** For 3D DRAM with an IGZO channel (Ha et al., IMW 2024; Rajashekhar et al., 2025, with Sandisk). 90:1 aspect ratio: good wafer-scale uniformity, 75% conformality, composition uniform along depth but not following the rule of mixtures.
-* **Multicomponent films.** Doped (Al:ZnO), nanolaminate (Al2O3:ZrO2), well mixed (HfxZr1-xO2). ALD suits these and deposition is additive, with diffusion in some cases. It closes with “Or is it?”.
+
+#### IGZO in high aspect ratio structures
+
+For 3D DRAM with an IGZO channel (Ha et al., IMW 2024; Rajashekhar et al., 2025, with Sandisk). At 90:1 aspect ratio: good wafer-scale uniformity, 75% conformality, composition uniform along depth but not following the rule of mixtures.
+
+#### Multicomponent films
+
+Doped (Al:ZnO), nanolaminate (Al2O3:ZrO2), well mixed (HfxZr1-xO2). ALD suits these and deposition is additive, with diffusion in some cases. It closes with “Or is it?”.
 
 ### Jin-Seong Park (Professor, Hanyang University) - oxide semiconductors from material to manufacturing
 
@@ -251,11 +264,11 @@ Much of the fine print is unreadable, so only headlines are here.
 
 No single reactor wins; each trades throughput against gas-exchange speed, chemistry range and cost.
 
-* Batch furnace: lowest cost per wafer, slow gas exchange.
-* Single wafer: sub-second gas exchange, higher cost per wafer.
-* Multi-station: single-wafer control at higher throughput, but station matching is needed.
-* Spatial ALD: no purge wait steps, highest throughput for thin films.
-* Mini-batch: in between.
+* **Batch furnace:** lowest cost per wafer, slow gas exchange.
+* **Single wafer:** sub-second gas exchange, higher cost per wafer.
+* **Multi-station:** single-wafer control at higher throughput, but station matching is needed.
+* **Spatial ALD:** no purge wait steps, highest throughput for thin films.
+* **Mini-batch:** in between.
 
 #### What next for 3D NAND
 
@@ -269,17 +282,9 @@ Speaker most likely Sanjay Gopinath (VP Global Products, Lam). Conclusions:
 * Vapour transport modelling guides process and hardware development. The complex 3D flash array can be modelled in 1D, and 1D transient models predict how transport scales for any array geometry.
 * ALTUS Halo extends to 1000-layer flash. It uses a 4-station chamber architecture with dedicated stations for key steps, scalable precursor delivery, and showerhead gas delivery for uniformity.
 
-### Talk at 17:09 - “Types of interfaces”
-
-One slide from the opening of a talk on interfaces. It classifies interfaces (gas-gas, gas-liquid, gas-solid, liquid-solid, solid-solid) and splits solid-solid into metal-metal, metal-semiconductor, metal-insulator, semiconductor-semiconductor, semiconductor-insulator, insulator-insulator and superconductor-to-MIS. This was very likely the start of Jinesh K B's (IIST) talk.
-
 ## Day 3 - 15 Dec
 
-Four talks, then posters.
-
-### Michael Nolan (Head of Group, Materials Modelling for Devices, Tyndall National Institute) - “Materials Processing from Atomistic Multiscale Simulations”
-
-Tyndall in numbers: 650+ researchers, 150+ MSc and PhD students, 90 industry researchers in residence, €500m infrastructure investment, €60m total annual income, 80% competitive funding.
+Three talks, then posters.
 
 ### David Muñoz-Rojas (CNRS Research Director, LMGP Grenoble) - spatial ALD
 
@@ -341,8 +346,9 @@ Push some areas outside the ALD window. Example: Ta2O5 densified by ions on top 
 
 After a few ALD cycles, unwanted nuclei appear on the no-growth surface. A short etch-back clears them, and the loop repeats until the target thickness.
 
-* Pro: fewer defects, more selective thickness.
-* Con: the etch can add defects (density, roughness, impurities) and takes time.
+**Pro:** Fewer defects and more selective thickness.
+
+**Con:** The etch can add defects (density, roughness, impurities) and takes time.
 
 His group proposed adding corrective etch steps to PEALD in 2017 (R. Vallée et al., _JVST A_ 35 (2017)). Example: NF3 added to the O2 plasma every few cycles. The same idea gives topographical selectivity (only sidewalls, or only tops) if the etch is chosen to match.
 {% endstep %}
@@ -378,39 +384,36 @@ CFx deposition fluorinates the surface, then Ar ion bombardment removes it (Ta2O
 | Al AMD #1 (amidinate)                      | About 5 nm (about 80 cycles)         | 2.5x the baseline                                       |
 | Al AMD #2 (amidinate)                      | More than 6.5 nm (up to 100+ cycles) | Over 3x; contact angle stays near 90°                   |
 
-Cost is the same for both amidinates. DSC shows no thermal decomposition before evaporation; AMD #1 evaporates at about 200 °C and #2 at about 215 °C (approx.).
-
-#### Next step
-
-Scale up on a 300 mm HVM tool with Al AMD #1 and #2, and optimise preclean and inhibition. The closing slide credits Anjana Devi's group at IFW Dresden (Harish Parala, Florian Preischel and others) and Lam's Velocity Lab, including Dennis Hausmann.
+* Cost is the same for both amidinates. DSC shows no thermal decomposition before evaporation; AMD #1 evaporates at about 200 °C and #2 at about 215 °C (approx.).
+* **Next step.** Scale up on a 300 mm HVM tool with Al AMD #1 and #2, and optimise preclean and inhibition. The closing slide credits Anjana Devi's group at IFW Dresden (Harish Parala, Florian Preischel and others) and Lam's Velocity Lab, including Dennis Hausmann.
 
 ## Posters
 
-15 posters from the 14 and 15 Dec sessions. The “HF” column marks how relevant each one is to HackerFab.
+Fifteen posters from the 14 and 15 Dec sessions.
 
-| Poster                                                                   | Authors (presenter first)                                                                                               | Institution                                                        | Gist                                                                                                                                                                                                                     | HF                       |
-| ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------ |
-| New liquid ruthenium precursors for ALD (PE-1)                           | Harish Parala, J. Obenlüneschloß, M. Gock, M. Unkrig-Bau, D. Gaiser, Anjana Devi                                        | IFW Dresden, Heraeus, Fraunhofer IMS, TU Dresden                   | Liquid Ru precursors for barrier-free interconnects below 10 nm (the HeRu31 work from Devi's talk)                                                                                                                       | Low                      |
-| Molecular engineering of Mo precursors for MoS2                          | Maxime Steinmetz, S. Cwik, J.-L. Wree, M. Nolan, H. Parala, A. Devi                                                     | IFW Dresden, Ruhr Uni Bochum, Tyndall, TU Dresden                  | Two new all-nitrogen Mo(VI) precursors, Mo(NtBu)2(dpamd)2 and Mo(NtBu)2(tBu2DAD), gram-scale synthesis, TGA, sublimes at 90 °C under vacuum                                                                              | Low                      |
-| Process optimisation of MoS2 by PEALD and post-sulfurisation             | B. Raju Naik, Mamta Raturi, Sera Sen, Saurabh Lodha                                                                     | IIT Bombay EE                                                      | MoS2 by PEALD at 150/250 °C, then a 1 h H2S anneal at 800 °C. 150 °C film plus anneal matches 250 °C film; longer H2S gives bigger grains but rougher film. Has a CVD vs MOCVD vs ALD comparison table                   | Medium (IITB, same fab)  |
-| Area-selective ALD for shunt-free silicon solar cells (DA-09)            | Nilesh, Namitha D'souza, Somnath C. Roy, Jatin K. Rath                                                                  | IIT Madras                                                         | Uses AS-ALD to stop TiO2 wrapping onto wafer edges and back, replacing laser scribing or chemical etch for edge isolation. Uses an Oxford FlexAL                                                                         | Low                      |
-| Wafer-scale processing of goldene FETs                                   | Sudhir Sharma, Ramesh Jagannathan                                                                                       | NYU Abu Dhabi                                                      | CMOS-compatible processing of single-atom-thick gold sheets into FET arrays over 4-inch Si                                                                                                                               | Low                      |
-| GROW2D: AI-driven process optimisation for ALD and 2D growth             | Raj Singh, Diya Kapoor, Gopalan Rajaraman                                                                               | IIT Bombay Chemistry                                               | Web platform that uses Bayesian optimisation and Gaussian process regression to suggest the next growth recipe. Shown on MoS2 CVD, to be extended to ALD                                                                 | High                     |
-| Atomistic insights into plasma ALD of h-BN (DFT + ML)                    | Manjeet Kumar, Ronald M. Pearlstein, Haripin Chandra, Saurabh Lodha, Maheswaran Shanmugam, Gopalan Rajaraman            | IIT Bombay Chemistry                                               | DFT plus molecular ML to screen boron precursors for plasma ALD of h-BN                                                                                                                                                  | Medium                   |
-| Advancing precursor design and growth kinetics in ALD: DFT to deposition | Arulkumar Rasu, Gopalan Rajaraman                                                                                       | IIT Bombay Chemistry                                               | Models metal ALD (Mo, Ti, Hf), impurity uptake (C, Cl, O) and multilayer stacks                                                                                                                                          | Medium                   |
-| Liquid-metal printed HfO2 dielectric for 2D WS2 transistors              | Not recorded                                                                                                            | Funded by IIT Bombay; used the IITB Nanofab                        | Squeeze-prints a Ga2O3 skin from liquid gallium, grows ALD HfO2 on it, and transfers the stack onto WS2. Subthreshold swing down to 74.5 mV/dec, gate leakage below 10⁻⁶ A/cm²                                           | Low                      |
-| Custom ALD reactor modelling (full title not recorded)                   | Abraham ... (full author list not recorded)                                                                             | NCPRE, IIT Bombay                                                  | A simulated 3.9 L custom chamber whose walls have 41x the wafer area. Sticking-probability model for TMA/H2O and a CFD mesh of 504,592 cells. Measured: TMA lingers 4–7x longer than the gas-exchange time (V/Q = 1.8 s) | Very high                |
-| Single-step MOCVD route to phase-pure Cu2O for BEOL p-type oxides        | Swagatika Nayak, S. S. Priyadarsini, K. Gandheev, Anjali Nair L, Subho Dasgupta, Srinivasan Raghavan, Sushobhan Avasthi | CeNSE, IISc Bangalore                                              | Cu2O exists only in a narrow oxygen/temperature window. They hit it in one step under the 450 °C BEOL limit                                                                                                              | Low                      |
-| Ultrathin ALD TiO2 and HfO2 interlayers in Pt/p-Si Schottky contacts     | C. P. Harisha, M.-H. Liao, C.-C. Kei, S. Joshi                                                                          | NIE Mysuru, NTU Taiwan, NITK, Taiwan Instrument Research Institute | 1–3 nm ALD interlayers change barrier height and inhomogeneity. TiO2 from TDMAT/H2O at 250 °C, 0.56 Å/cycle; HfO2 from TEMAH/H2O at 300 °C, 0.60 Å/cycle                                                                 | Medium (NTU Taiwan link) |
-| ALD W-doped SnO2 TFTs for indium-free BEOL                               | Mansi Anil Patil, D. Dhoble, S. Kubakaddi, M. Raturi, M. A. Villena, G. Thareja, Saurabh Lodha                          | IIT Bombay EE (SLODHA, IITBNF), Univ. Granada, Applied Materials   | PEALD supercycles of TDMASn and a W precursor with O2 plasma at 150 °C, tracked by in-situ ellipsometry                                                                                                                  | High (IITB, in-situ SE)  |
-| Work-function-driven contacts in ALD ZnO:HfOx UV photodetectors          | Meenakshi, Prathap Pathi                                                                                                | CSIR-NPL New Delhi, AcSIR                                          | Hf in ALD ZnO shifts the work function and the Al contact behaviour in MSM UV detectors                                                                                                                                  | Low                      |
-| ZnON poster (full title not recorded)                                    | Not recorded                                                                                                            | Not recorded                                                       | Why nitrogen in ZnO: tunes band gap, improves properties, XPS evidence                                                                                                                                                   | Low                      |
+| Poster                                                                   | Authors (presenter first)                                                                                               | Institution                                                        | Gist                                                                                                                                                                                                                     |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| New liquid ruthenium precursors for ALD (PE-1)                           | Harish Parala, J. Obenlüneschloß, M. Gock, M. Unkrig-Bau, D. Gaiser, Anjana Devi                                        | IFW Dresden, Heraeus, Fraunhofer IMS, TU Dresden                   | Liquid Ru precursors for barrier-free interconnects below 10 nm (the HeRu31 work from Devi's talk)                                                                                                                       |
+| Molecular engineering of Mo precursors for MoS2                          | Maxime Steinmetz, S. Cwik, J.-L. Wree, M. Nolan, H. Parala, A. Devi                                                     | IFW Dresden, Ruhr Uni Bochum, Tyndall, TU Dresden                  | Two new all-nitrogen Mo(VI) precursors, Mo(NtBu)2(dpamd)2 and Mo(NtBu)2(tBu2DAD), gram-scale synthesis, TGA, sublimes at 90 °C under vacuum                                                                              |
+| Process optimisation of MoS2 by PEALD and post-sulfurisation             | B. Raju Naik, Mamta Raturi, Sera Sen, Saurabh Lodha                                                                     | IIT Bombay EE                                                      | MoS2 by PEALD at 150/250 °C, then a 1 h H2S anneal at 800 °C. 150 °C film plus anneal matches 250 °C film; longer H2S gives bigger grains but rougher film. Has a CVD vs MOCVD vs ALD comparison table                   |
+| Area-selective ALD for shunt-free silicon solar cells (DA-09)            | Nilesh, Namitha D'souza, Somnath C. Roy, Jatin K. Rath                                                                  | IIT Madras                                                         | Uses AS-ALD to stop TiO2 wrapping onto wafer edges and back, replacing laser scribing or chemical etch for edge isolation. Uses an Oxford FlexAL                                                                         |
+| Wafer-scale processing of goldene FETs                                   | Sudhir Sharma, Ramesh Jagannathan                                                                                       | NYU Abu Dhabi                                                      | CMOS-compatible processing of single-atom-thick gold sheets into FET arrays over 4-inch Si                                                                                                                               |
+| GROW2D: AI-driven process optimisation for ALD and 2D growth             | Raj Singh, Diya Kapoor, Gopalan Rajaraman                                                                               | IIT Bombay Chemistry                                               | Web platform that uses Bayesian optimisation and Gaussian process regression to suggest the next growth recipe. Shown on MoS2 CVD, to be extended to ALD                                                                 |
+| Atomistic insights into plasma ALD of h-BN (DFT + ML)                    | Manjeet Kumar, Ronald M. Pearlstein, Haripin Chandra, Saurabh Lodha, Maheswaran Shanmugam, Gopalan Rajaraman            | IIT Bombay Chemistry                                               | DFT plus molecular ML to screen boron precursors for plasma ALD of h-BN                                                                                                                                                  |
+| Advancing precursor design and growth kinetics in ALD: DFT to deposition | Arulkumar Rasu, Gopalan Rajaraman                                                                                       | IIT Bombay Chemistry                                               | Models metal ALD (Mo, Ti, Hf), impurity uptake (C, Cl, O) and multilayer stacks                                                                                                                                          |
+| Liquid-metal printed HfO2 dielectric for 2D WS2 transistors              | Not recorded                                                                                                            | Funded by IIT Bombay; used the IITB Nanofab                        | Squeeze-prints a Ga2O3 skin from liquid gallium, grows ALD HfO2 on it, and transfers the stack onto WS2. Subthreshold swing down to 74.5 mV/dec, gate leakage below 10⁻⁶ A/cm²                                           |
+| Custom ALD reactor modelling (full title not recorded)                   | Abraham ... (full author list not recorded)                                                                             | NCPRE, IIT Bombay                                                  | A simulated 3.9 L custom chamber whose walls have 41x the wafer area. Sticking-probability model for TMA/H2O and a CFD mesh of 504,592 cells. Measured: TMA lingers 4–7x longer than the gas-exchange time (V/Q = 1.8 s) |
+| Single-step MOCVD route to phase-pure Cu2O for BEOL p-type oxides        | Swagatika Nayak, S. S. Priyadarsini, K. Gandheev, Anjali Nair L, Subho Dasgupta, Srinivasan Raghavan, Sushobhan Avasthi | CeNSE, IISc Bangalore                                              | Cu2O exists only in a narrow oxygen/temperature window. They hit it in one step under the 450 °C BEOL limit                                                                                                              |
+| Ultrathin ALD TiO2 and HfO2 interlayers in Pt/p-Si Schottky contacts     | C. P. Harisha, M.-H. Liao, C.-C. Kei, S. Joshi                                                                          | NIE Mysuru, NTU Taiwan, NITK, Taiwan Instrument Research Institute | 1–3 nm ALD interlayers change barrier height and inhomogeneity. TiO2 from TDMAT/H2O at 250 °C, 0.56 Å/cycle; HfO2 from TEMAH/H2O at 300 °C, 0.60 Å/cycle                                                                 |
+| ALD W-doped SnO2 TFTs for indium-free BEOL                               | Mansi Anil Patil, D. Dhoble, S. Kubakaddi, M. Raturi, M. A. Villena, G. Thareja, Saurabh Lodha                          | IIT Bombay EE (SLODHA, IITBNF), Univ. Granada, Applied Materials   | PEALD supercycles of TDMASn and a W precursor with O2 plasma at 150 °C, tracked by in-situ ellipsometry                                                                                                                  |
+| Work-function-driven contacts in ALD ZnO:HfOx UV photodetectors          | Meenakshi, Prathap Pathi                                                                                                | CSIR-NPL New Delhi, AcSIR                                          | Hf in ALD ZnO shifts the work function and the Al contact behaviour in MSM UV detectors                                                                                                                                  |
+| ZnON poster (full title not recorded)                                    | Not recorded                                                                                                            | Not recorded                                                       | Why nitrogen in ZnO: tunes band gap, improves properties, XPS evidence                                                                                                                                                   |
 
 The Schottky interlayer poster lists National Taiwan University. An NTU Taiwan master's student at the workshop has also built his own ALD and may be connected to that group.
 
 ## Notebook
 
-Handwritten notes, typed up. Uncertain words are marked \[?].
+Handwritten notes, typed up. Uncertain words are marked `[?]`.
 
 ### Ageeth Bol (2D materials + ALD)
 
@@ -418,7 +421,7 @@ Handwritten notes, typed up. Uncertain words are marked \[?].
 * 2D materials: a monolayer, usually larger atomic mass, high mobility and low leakage. imec has 2D materials on its roadmap.
 * Scotch-tape method: very crystalline output and a fairly easy process, but poor thickness control.
 * Large-scale synthesis is by CVD at around 1000 °C. Yields are best on sapphire wafers, but transferring from sapphire to the target isn't compatible with 3D stacks.
-* MoS2 grows linearly with the number of ALD cycles (at 450 °C), measured by spectroscopic ellipsometry. Margin note: thermal ALD for MoS2 gives conformality, about 5x PEALD \[?].
+* MoS2 grows linearly with the number of ALD cycles (at 450 °C), measured by spectroscopic ellipsometry. Margin note: thermal ALD for MoS2 gives conformality, about 5x PEALD `[?]`.
 * TBDS is preferred over H2S for safety and transport (H2S is toxic).
 * MoO2Cl2 is very volatile, so a good precursor for thermal ALD.
 
@@ -435,7 +438,7 @@ Handwritten notes, typed up. Uncertain words are marked \[?].
 * Veeco makes ALD tools. ALD is self-limiting and sequential.
 * Residual hydroxyl H stays on the substrate because of TMA's steric hindrance: 2–3% at high temperature, 20% at low temperature. That is very bad for PERC solar cells, where the Si backside is passivated.
 * Anneal at 350–450 °C for passivation. Anneal at 700–800 °C for metallisation, to lower surface recombination.
-* This outgasses hydrogen and causes blisters. Solved by a thin (about 5 nm \[?]) annealed Al2O3 layer so H escapes \[?].
+* This outgasses hydrogen and causes blisters. Solved by a thin (about 5 nm `[?]`) annealed Al2O3 layer so H escapes `[?]`.
 
 ### Lam (metallisation / molybdenum)
 
@@ -443,19 +446,11 @@ Handwritten notes, typed up. Uncertain words are marked \[?].
 * For NAND, MoO2Cl2 is preferred. For DRAM, MoCl5 is preferred.
 * The basic problem with ALD Mo is the surface-energy mismatch between substrate and metal. An intermediate nitride layer is needed, because dielectric-nitride and nitride-metal attraction are comparable.
 * ALD TiN + ALD W (Lam ALTUS LFW).
-*   Overall reaction: MoO2Cl2 + 3 H2 → Mo + 2 H2O + 2 HCl. Steps:
-
-    1. Dissociative adsorption of MoO2Cl2.
-    2. Dissociative adsorption of H2 where Mo is available.
-    3. Adsorbed H reacts with adsorbed MoOx.
-    4. By-products (H2O, HCl) desorb.
-
-    Step (iv) is rate-limiting. DFT is used for sticking coefficients.
+* Overall reaction: MoO2Cl2 + 3 H2 → Mo + 2 H2O + 2 HCl. Steps: (i) dissociative adsorption of MoO2Cl2, (ii) dissociative adsorption of H2 where Mo is available, (iii) adsorbed H reacts with adsorbed MoOx, (iv) by-products (H2O, HCl) desorb. Step (iv) is rate-limiting. DFT is used for sticking coefficients.
 * Flash word-line metallisation: word-line diffusion time increases with metal thickness.
 
 ### Day 3 — Michael Nolan, materials modelling for CMOS integration (Tyndall)
 
-* Ireland is actually good for semis.
 * Filters for choosing a material: F1, the property you want. F2, can it be deposited. F3, a second property, more important because it is application oriented.
 * Loop: model → synthesise → check properties → electrical tests → back to model.
 * They do quick work on 2-inch wafers, then send to imec for 12-inch checks.
@@ -464,91 +459,3 @@ Handwritten notes, typed up. Uncertain words are marked \[?].
 * Precursor molecules, surface process chemistry, ML and device measurements should all be modelled together through TCAD (“multiscale modelling”). This heavily saves time.
 * Thermal self-limiting ALE of HfO2: HfO2 + HF → HfF4 surface layer + H2O, then TiCl4 removes it. Whether a step is self-limiting or spontaneous is checked with Gibbs free energy vs temperature plots.
 * Amorphous HfO2 and ZrO2 etch faster than crystalline films.
-
-### Jiyeon Kim, Lam (Al precursors for selective dielectric-on-metal)
-
-* MRS = market required spec.
-* Inhibition = inhibitor deposition.
-
-## What matters for HackerFab
-
-The most useful outcome is a clear path to a student-built thermal ALD for Al2O3, plus a set of people to ask.
-
-### If we build an ALD
-
-* Start with TMA + H2O Al2O3. It is the textbook reaction (Banerjee), its window is wide (150–250 °C, Bhatia), and every in-situ tool is calibrated against it. TMA is pyrophoric, so it needs proper handling; Devi's talk shows the field moving to non-pyrophoric alternatives such as Zn(DMP)2.
-* Bhatia's six steps are a ready project plan: precursor, co-reactant, delivery, start temperature, saturation curves, then map the window.
-* Avoid solid precursors (they clog at cold spots and their sublimation rate drifts). Check stability at bubbler temperature for days and at deposition temperature for seconds.
-* Purge times matter more than they look. The NCPRE IIT Bombay poster measured TMA lingering 4–7x longer than the gas-exchange time in a custom chamber. Their modelling (CFD plus a sticking-probability model) is close to our digital-twin work. Finding that group is the top action from the posters.
-* Low-temperature ALD leaves more hydrogen in films (about 20% vs 2–3%, notebook), which can blister on later anneals.
-
-### Monitoring and digital twins
-
-* Banerjee's message lines up with HackerFab's digital twin and pre-emptive simulation work: in-situ data plus ML shortens process development. Random forests on in-situ data, with feature importance to find root causes, are a cheap place to start.
-* A full in-situ spectroscopic ellipsometer is out of reach. Cheaper in-situ options from his table: a quartz crystal microbalance for mass per half-cycle, or a residual gas analyser for by-products.
-* IIT Bombay's GROW2D poster (Rajaraman group) already does Bayesian recipe optimisation. Worth talking to them before writing our own.
-
-### Plasma, RF and the OES
-
-* Vallée's talk gives the physics for HackerFab's RF work: ion energy is about e(Vp - Vdc), and bias power sets Vdc. Low-energy ions (1–30 eV) help PEALD, while too much sputters the film. The matching network and the RF source PCB decide what plasma we can run.
-* An OES on our own plasma would see the species he talks about (radicals versus ions) and could tell us what a recipe change actually did.
-
-### People to follow up
-
-{% stepper %}
-{% step %}
-### Jinesh K B, IIST
-
-He built an ALD system (DST project, 2020–2023).
-{% endstep %}
-
-{% step %}
-### NTU Taiwan master's student
-
-Built his own ALD.
-{% endstep %}
-
-{% step %}
-### The NCPRE IIT Bombay custom-reactor team
-
-Abraham ... They are on campus.
-{% endstep %}
-
-{% step %}
-### Gopalan Rajaraman's group, IIT Bombay Chemistry
-
-GROW2D, DFT of ALD precursors. On campus.
-{% endstep %}
-
-{% step %}
-### Saurabh Lodha's SLODHA lab, IIT Bombay EE
-
-PEALD with in-situ SE, MoS2, W:SnO2. On campus and on the organising committee.
-{% endstep %}
-
-{% step %}
-### Triratna Muneshwar, IIT Bombay Metallurgical Engineering and Materials Science
-
-On the organising committee. His non-ideality model is the one Veeco uses.
-{% endstep %}
-{% endstepper %}
-
-## Fact checks and unclear items
-
-### Fact checks
-
-| Claim                                       | Source                | Check                                                                                                                                                                                                                                                                                                                                                                        | Verdict                                                                 |
-| ------------------------------------------- | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| A good ellipsometer costs about USD 150k    | Banerjee, typed notes | No vendor publishes a price. University of Southampton tendered a 200 mm spectroscopic ellipsometer at £250,000 excluding VAT in 2023 ([tender](https://www.find-tender.service.gov.uk/Notice/020225-2023)). Market reports put standard SE systems at about USD 45k-150k and automated research systems above USD 200k. A used benchtop SE was listed on eBay at USD 12,000 | Plausible for a research in-situ SE; full wafer-mapping tools cost more |
-| TBDS replaces H2S in MoS2 PEALD             | Bol                   | Published as Campbell, ..., Bol, _Chem. Mater._ 37(4), 1478-1490 (2025). Abstract: TBDS is far less hazardous and cheaper than H2S, and gives layered, stoichiometric MoS2 ([UCC record](https://research.ucc.ie/en/publications/di-tert-butyl-disulfide-as-a-replacement-for-hydrogen-sulfide-in/))                                                                         | Confirmed                                                               |
-| The tool was a Veeco Fiji G2                | Bol                   | Veeco press coverage confirms UM used a Fiji G2 PEALD for this work ([Semiconductor Today](https://semiconductor-today.com/news_items/2025/jun/veeco-michigan-190625.shtml))                                                                                                                                                                                                 | Confirmed                                                               |
-| Jinesh K B (IIST) built an ALD system       | Conference programme  | DST Device Development Programme project, PI Dr K. B. Jinesh, IIST, INR 1.13 crore, 2020-2023 ([India Science and Technology](https://indiascienceandtechnology.gov.in/node/162955)). The project title on that page reads “Department of an Atomic Layer Deposition System”, most likely a typo for “Development”                                                           | Confirmed (as a funded build)                                           |
-| Mo melts at about 2623 °C                   | Lam                   | Standard value                                                                                                                                                                                                                                                                                                                                                               | Confirmed                                                               |
-| First low-temperature ALD chemistry in 1997 | Surthi                | Klaus, Sneh, George, _Science_ 278, 1934 (1997), catalysed SiO2 ALD                                                                                                                                                                                                                                                                                                          | Confirmed                                                               |
-
-### Unclear or not covered
-
-* Not covered: the morning of Day 1. Oliver Briel's talk is from handwritten notes only.
-* The speaker of the Day 2 Lam talk on ALD Mo is not confirmed; likely Sanjay Gopinath.
-* Numbers marked “approx.” are best readings and may be slightly off. Jin-Seong Park's talk is covered at headline level only.
-* Full titles were not recorded for the custom-reactor (NCPRE), ZnON and WS2/HfO2 posters.
